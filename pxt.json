@@ -1,0 +1,29 @@
+{
+    "name": "Zune The Music Player",
+    "description": "the zune is a music player",
+    "dependencies": {
+        "device": "*",
+        "zune-assets": "github:kiki-lee/zune-assets#v0.0.13"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "images.g.jres",
+        "images.g.ts",
+        "tutorial.custom.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.0.14",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "theme": "zune"
+}
